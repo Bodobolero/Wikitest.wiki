@@ -26,13 +26,13 @@ You can clone it like this in the Macos Terminal command line
 
 ```git clone [git@github.com](mailto:git@github.com):Bodobolero/Wikitest.git```
 
-## Adding a new category 
+## Adding a new category (in your local repo clone)
 
 To add a new category into the JohnnyDecimal system just edit
 
 _Sidebar.md
 
-## Adding a new page to a category
+## Adding a new page to a category (in your local repo clone)
 
 To add a new page to the wiki, e.g. a new leader page under category “Leadership” called "21.01 Elon Musk"
 
