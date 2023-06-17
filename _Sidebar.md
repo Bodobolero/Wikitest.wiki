@@ -1,6 +1,6 @@
 * 10-19 Company mission
   * 11 Mission statement
-    * [11 Mission statement](11.01-Mission-Statement)
+    * [11.01 Mission statement](11.01-Mission-Statement)
   * 12 Pitches and demos <TODO>
   * 13 Use cases and user stories
     * [13.01 Generate SQL for natural language question](/10-19-Company-mission/13-Use-cases-and-user-stories/13.01-Generate-SQL-for-natrual-language-question)
