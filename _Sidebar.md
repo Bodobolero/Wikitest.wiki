@@ -1,9 +1,9 @@
 * 10-19 Company mission
   * 11 Mission statement
-    * [11.01 Mission statement](/wiki/11.01-Mission-Statement)
+    * [11.01 Mission statement](11.01-Mission-Statement)
   * 12 Pitches and demos <TODO>
   * 13 Use cases and user stories
-    * [13.01 Generate SQL for natural language question](/wiki/13.01-Generate-SQL-for-natural-language-question)
+    * [13.01 Generate SQL for natural language question](13.01-Generate-SQL-for-natural-language-question)
 * 20-29 Team and human resources
   * [21 Leadership](/wiki/21-Leadership)
   * [22 Team members](/wiki/22-Team-members)
