@@ -24,7 +24,7 @@ Once you are a collaborator you can directly edit *existing pages* on github.com
 
 To change the JohnnyDecimal category hierarchy or add new pages, clone the wiki's GitHub repo and edit locally, then push back to GitHub repo.
 
-You can clone it like this in the Macos Terminal command line
+You can clone it like this in the MacOs Terminal command line
 
 ```git clone git@github.com:Bodobolero/Wikitest.wiki.git```
 
