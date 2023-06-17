@@ -20,7 +20,7 @@ Example of an internal link (link to another page in this wiki):
 
 Before you can contribute you must be added by me as a collaborator to the wiki GitHub repository - open an issue or ping me if you want to collaborate.
 
-Once you are a collaborator you can directly edit *existing pages* on github.com
+Once you are a collaborator you can directly edit **existing pages** on github.com
 
 To change the JohnnyDecimal category hierarchy or add new pages, clone the wiki's GitHub repo and edit locally, then push back to GitHub repo.
 
@@ -44,9 +44,13 @@ Create directory structure for “Leadership” because this is the first page i
 
 ```mkdir -p 20-29-Team-and-human-resources/21-Leadership```
 
+**Important: in the directory names replace all spaces in the categories by dashes, otherwise your markdown files in the directory will NOT show up in the wiki.**
+
 Create the markdown file in the editor of your choice
 
 ```code 20-29-Team-and-human-resources/21-Leadership/21.01-Elon-Musk.md``
+
+**Important: again replace spaces in the topic title by dashes or your page will not be visible.**
 
 Add the content to the markdown file and commit to github.
 
