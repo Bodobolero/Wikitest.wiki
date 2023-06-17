@@ -48,7 +48,7 @@ Create directory structure for “Leadership” because this is the first page i
 
 Create the markdown file in the editor of your choice
 
-```code 20-29-Team-and-human-resources/21-Leadership/21.01-Elon-Musk.md``
+```code 20-29-Team-and-human-resources/21-Leadership/21.01-Elon-Musk.md```
 
 **Important: again replace spaces in the topic title by dashes or your page will not be visible.**
 
