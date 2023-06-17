@@ -26,7 +26,7 @@ To change the JohnnyDecimal category hierarchy or add new pages, clone the wiki'
 
 You can clone it like this in the Macos Terminal command line
 
-```git clone [git@github.com](mailto:git@github.com):Bodobolero/Wikitest.git```
+```git clone git@github.com:Bodobolero/Wikitest.wiki.git```
 
 ## Adding a new category (in your local repo clone)
 
