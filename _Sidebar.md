@@ -1,3 +1,4 @@
+[Home](Home)
 * 10-19 Company mission
   * 11 Mission statement
     * [11.01 Mission statement](11.01-Mission-Statement)
