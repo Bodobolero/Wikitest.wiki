@@ -18,7 +18,9 @@ Example of an internal link (link to another page in this wiki):
 
 ## Contributing
 
-Directly edit existing pages on github.com
+Before you can contribute you must be added by me as a collaborator to the wiki GitHub repository - open an issue or ping me if you want to collaborate.
+
+Once you are a collaborator you can directly edit *existing pages* on github.com
 
 To change the JohnnyDecimal category hierarchy or add new pages, clone the wiki's GitHub repo and edit locally, then push back to GitHub repo.
 
