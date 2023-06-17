@@ -55,7 +55,7 @@ Edit the _Sidebar.md and link your new page in the correct category:
 ```
 * 20-29 Team and human resources
   * 21 Leadership
-    * [21.01 Elon Musk](13.01-Elon-Musk)
+    * [21.01 Elon Musk](21.01-Elon-Musk)
 ```
 
 
